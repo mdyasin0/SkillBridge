@@ -9,7 +9,7 @@
 // });
 
 
-// cloude database  TIBD 
+// cloude database  aiven.io
 
 // export const db = mysql.createPool({
 //   host: process.env.DB_HOST,
